@@ -6,7 +6,7 @@ I build AI agents and automations that take real work off people's plates, mostl
 
 - **Experience:** management consulting (internship) and AI automation for the go-to-market team of a health-tech start-up
 - **Exchange:** Nanyang Technological University, Singapore (Aug–Dec 2027)
-- **Into:** applied AI, hackathons, strategy work in tech-heavy industries
+- **Into:** Consulting, applied AI, hackathons, strategy work in tech-heavy industries
 
 ### Selected projects
 
