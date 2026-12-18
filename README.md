@@ -13,7 +13,7 @@ I build AI agents and automations that take real work off people's plates, mostl
 | Project | What it does | Stack |
 |---|---|---|
 | [**Anki-flashcard-skill**](https://github.com/valentin-builds/Anki-flashcard-skill) | Turns annotated lecture slides into ready-to-import Anki decks. You mark what matters in pink, Claude drafts the questions, you approve, the deck gets built. | Python · Claude Code skill |
-| [**Hackathon-Kit**](https://github.com/valentin-builds/Hackathon-Kit) | Template that takes a team from challenge to a deployed, clickable demo plus pitch in a few hours: agent skills for every phase, a mock mode so the demo never breaks, automated demo checks. | TypeScript · Next.js · Playwright · Vercel |
+| [**Hackathon-Kit**](https://github.com/valentin-builds/Hackathon-Kit) | Template that takes a team from challenge to a deployed, clickable demo plus pitch to support during hackathons: agent skills for every phase, a mock mode so the demo never breaks, automated demo checks. | TypeScript · Next.js · Playwright · Vercel |
 
 ### Toolbox
 
